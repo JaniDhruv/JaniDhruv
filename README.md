@@ -269,24 +269,24 @@ ask_me_about: [React, Next.js, Node/Express, Ruby on Rails, C# / ASP.NET, Python
 
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
+<td align="center" valign="middle" width="33%"><a href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faplvf4g3i0zqmx1ocv3l.png" alt="I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug" width="300" height="150"></a></td>
 <td align="center" valign="middle" width="33%"><a href="https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulxm2g5ri6759si3tf27.png" alt="The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving" width="300" height="150"></a></td>
 <td align="center" valign="middle" width="33%"><a href="https://dev.to/devengers/devengers-weekly-1-the-mcp-reality-check-career-moats-and-25-weeks-on-the-radar-23ec"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1hfp6oxm2afnbjw9zfke.png" alt="DEVengers Weekly #1: The MCP Reality Check, Career Moats, and 25 Weeks on the Radar 🚀" width="300" height="150"></a></td>
-<td align="center" valign="middle" width="33%"><a href="https://dev.to/dj29/pitchpulse-rehearsing-recovery-for-high-pressure-speaking-powered-by-presage-smartspectra-3387"><img src="https://raw.githubusercontent.com/github/explore/main/topics/devto/devto.png" alt="PitchPulse — Rehearsing Recovery for High-Pressure Speaking (Powered by Presage SmartSpectra)" width="300" height="150"></a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49" title="I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug">I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube…</a></strong></td>
 <td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg" title="The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving">The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in…</a></strong></td>
 <td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/devengers/devengers-weekly-1-the-mcp-reality-check-career-moats-and-25-weeks-on-the-radar-23ec" title="DEVengers Weekly #1: The MCP Reality Check, Career Moats, and 25 Weeks on the Radar 🚀">DEVengers Weekly #1: The MCP Reality Check, Career Moats,…</a></strong></td>
-<td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/dj29/pitchpulse-rehearsing-recovery-for-high-pressure-speaking-powered-by-presage-smartspectra-3387" title="PitchPulse — Rehearsing Recovery for High-Pressure Speaking (Powered by Presage SmartSpectra)">PitchPulse — Rehearsing Recovery for High-Pressure Speaking…</a></strong></td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32"><sub>📅 Dec 16 &nbsp;&bull;&nbsp; ⏱️ 6 min read</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>📅 Dec 6 &nbsp;&bull;&nbsp; ⏱️ 3 min read</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>📅 Nov 17 &nbsp;&bull;&nbsp; ⏱️ 6 min read</sub></td>
-<td align="center" valign="middle" width="33%" height="32"><sub>📅 Nov 16 &nbsp;&bull;&nbsp; ⏱️ 5 min read</sub></td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 53 &nbsp;&bull;&nbsp; 💬 30</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>❤️ 85 &nbsp;&bull;&nbsp; 💬 26</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>❤️ 100 &nbsp;&bull;&nbsp; 💬 29</sub></td>
-<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 57 &nbsp;&bull;&nbsp; 💬 11</sub></td>
 </tr>
 </table>
 
