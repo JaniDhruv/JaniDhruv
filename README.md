@@ -284,7 +284,7 @@ ask_me_about: [React, Next.js, Node/Express, Ruby on Rails, C# / ASP.NET, Python
 <td align="center" valign="middle" width="33%" height="32"><sub>📅 Nov 17 &nbsp;&bull;&nbsp; ⏱️ 6 min read</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 53 &nbsp;&bull;&nbsp; 💬 30</sub></td>
+<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 63 &nbsp;&bull;&nbsp; 💬 33</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>❤️ 85 &nbsp;&bull;&nbsp; 💬 26</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>❤️ 100 &nbsp;&bull;&nbsp; 💬 29</sub></td>
 </tr>
