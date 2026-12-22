@@ -269,24 +269,24 @@ ask_me_about: [React, Next.js, Node/Express, Ruby on Rails, C# / ASP.NET, Python
 
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
+<td align="center" valign="middle" width="33%"><a href="https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgfuyrkjvr1ymdjg74uwd.png" alt="DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org &amp; 200-Star Open Source" width="300" height="150"></a></td>
 <td align="center" valign="middle" width="33%"><a href="https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F29zqa2gh02rbqgkrffsc.png" alt="Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story" width="300" height="150"></a></td>
 <td align="center" valign="middle" width="33%"><a href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faplvf4g3i0zqmx1ocv3l.png" alt="I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug" width="300" height="150"></a></td>
-<td align="center" valign="middle" width="33%"><a href="https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg"><img src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulxm2g5ri6759si3tf27.png" alt="The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving" width="300" height="150"></a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1" title="DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org &amp; 200-Star Open Source">DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org &amp;…</a></strong></td>
 <td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf" title="Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story">Vanishing Into a Meme Blog, Coming Out With a Career: My DEV…</a></strong></td>
 <td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49" title="I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug">I Built a 60fps Three.js &amp; Canvas Studio for 14 YouTube…</a></strong></td>
-<td align="center" valign="top" width="33%" height="72"><strong><a href="https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg" title="The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving">The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in…</a></strong></td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32"><sub>📅 Dec 22 &nbsp;&bull;&nbsp; ⏱️ 8 min read</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>📅 Dec 17 &nbsp;&bull;&nbsp; ⏱️ 12 min read</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>📅 Dec 16 &nbsp;&bull;&nbsp; ⏱️ 6 min read</sub></td>
-<td align="center" valign="middle" width="33%" height="32"><sub>📅 Dec 6 &nbsp;&bull;&nbsp; ⏱️ 3 min read</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 124 &nbsp;&bull;&nbsp; 💬 53</sub></td>
-<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 99 &nbsp;&bull;&nbsp; 💬 50</sub></td>
-<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 85 &nbsp;&bull;&nbsp; 💬 26</sub></td>
+<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 70 &nbsp;&bull;&nbsp; 💬 9</sub></td>
+<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 131 &nbsp;&bull;&nbsp; 💬 53</sub></td>
+<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 100 &nbsp;&bull;&nbsp; 💬 51</sub></td>
 </tr>
 </table>
 
